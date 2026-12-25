@@ -1,0 +1,8 @@
+{
+  "name": "design-language-motion",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.jsx",
+    "render": "remotion render src/index.jsx Promo out.mp4 --props=props.json"
+  }
+}

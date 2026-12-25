@@ -1,0 +1,11 @@
+{
+  "bg": "#FF86D3",
+  "ink": "#0C0C0C",
+  "paper": "#F4F2EA",
+  "font": "Impact, 'Arial Narrow Bold', sans-serif",
+  "stepFps": 10,
+  "hero": "hero.png",
+  "stickers": ["s1.png", "s2.png", "s3.png", "s4.png", "s5.png", "s6.png"],
+  "words": ["DESIGN", "ONE", "THING"],
+  "outro": ["CLAUDE", "MAKES", "THE REST"]
+}

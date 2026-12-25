@@ -2,7 +2,7 @@
 
 A Claude skill that turns a few hand-made assets into a consistent design language, then uses it for everything else in your app or site.
 
-You design the first few pieces. Claude writes down the style and copies it, using [fal](https://fal.ai) to generate new assets from your references.
+You bring references. Claude writes down the style and copies it, using [fal](https://fal.ai) for images, cutouts, 3D and video loops, and [Remotion](https://remotion.dev) for animation.
 
 ## Install
 
@@ -14,19 +14,20 @@ Or copy `skills/design-language` into `~/.claude/skills/`.
 
 ## Use
 
-1. Put 3 to 6 pieces you made or picked in `design/references/`: a screen, an illustration or mascot, and a small element like a button or icon.
-2. Set `FAL_KEY` in your environment. Only needed for generating images.
+1. Collect whatever you have: images, folders, screen recordings, App Store links, your live site.
+2. Set `FAL_KEY` in your environment. Only needed for generating with fal.
 3. Ask Claude something like:
 
-> use the design-language skill to write DESIGN.md from my references, then make an empty state illustration
+> use the design-language skill on these references, then make a mascot and a short launch animation
 
 Claude shows you `DESIGN.md` before it generates anything.
 
 ## Good to know
 
-- fal charges for each image. The skill tells Claude to say how many it plans to make first.
+- fal charges for every run. The skill tells Claude to say what it plans to make first.
 - Keep your fal key out of your repo and out of client code.
-- The image script needs Python 3 and nothing else.
+- The scripts need Python 3. Collecting references also needs ffmpeg, and animation needs Node.
+- Remotion has its own license. It is free for individuals and small teams.
 - Use your own references. Don't use it to copy another app's logo or mascot.
 
 ## License
