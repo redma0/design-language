@@ -57,11 +57,16 @@ python3 scripts/gen.py loop   hero.mp4 hero.png "tail flicks, body bobs, camera 
 
 How to avoid mid results:
 
-1. Make 4 versions, look at all of them, and pick one. Never take the first by default.
+1. Make 4 versions, look at all of them, and pick one. Never take the first by default. The 4 will be small variations, so for different ideas write different prompts.
 2. Describe the shape, not just the subject: silhouette, proportions, what is exaggerated, what is left out. "A dog" gives you a stock dog.
-3. If it comes out too realistic or smooth, say what to remove: no anatomy, no smooth curves, no shading.
-4. Add the winner to the style references before making the next asset, so the set gets tighter.
-5. Keep text out of images. Add it in code.
+3. Say exactly how edges and texture behave, and where. "Coarse spray bursting from one or two spots, other edges torn and chipped" works. "Spray paint style" does not.
+4. Rule out the usual failures by name: not realistic, not soft, not evenly textured, no glow, no border, no text.
+5. For a new character, add: "Do not reuse any animal, face or pose from the references."
+6. Leave out references that are mostly photos, unless photos are the style.
+7. Add the winner to the style references before making the next asset, so the set gets tighter.
+8. Keep text out of images. Add it in code.
+
+Check cutouts up close. They can lose loose texture such as splatter and leave background color behind. For flat one-color art, make it transparent from the color in code instead. Video loops can take over 10 minutes, so run them in the background.
 
 ## 4. Build UI
 
